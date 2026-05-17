@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Two Natural Numbers</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Add Two Natural Numbers</h1>
+    <form id="add-form">
+      <label>
+        First number
+        <input id="a" type="number" min="0" step="1" required />
+      </label>
+      <label>
+        Second number
+        <input id="b" type="number" min="0" step="1" required />
+      </label>
+      <button type="submit">Calculate Sum</button>
+    </form>
+    <div id="result" aria-live="polite"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
